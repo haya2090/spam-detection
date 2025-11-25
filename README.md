@@ -1,2 +1,2 @@
-# spam-detection
-Developed an SMS spam detection system using Logistic Regression. Preprocessed text with tokenization, stopword removal, and lemmatization, extracted features via TF-IDF, and deployed a Streamlit app for real-time spam classification
+# SMS-Spam-detection
+Link for SMS spam classification: https://sms-spam-detection-8tttbnr7usgugkkq5rkjxq.streamlit.app/
